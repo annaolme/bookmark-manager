@@ -17,3 +17,5 @@ Save, tag and organize your bookmarks. Built with React, TypeScript and Vite.
 npm install
 npm run dev
 ```
+
+Click any tag to filter bookmarks.
